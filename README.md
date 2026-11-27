@@ -4,9 +4,7 @@ An end-to-end machine learning application for predicting student dropout risk u
 
 ## Live Demo
 
-**Deployed Application:** [View Live Dashboard](YOUR_VERCEL_URL)
-
-**API Documentation:** [Explore API](YOUR_VERCEL_URL/docs)
+**Deployed Application:** [View Live Dashboard](https://vercel.com/saph1/student-dropout-risk-classifier-955v/HyVAGfnYg7FvcjThfzubPrP7gE8U)
 
 ## Project Overview
 
@@ -220,9 +218,8 @@ The application is deployed on Vercel using its FastAPI support.
 
 To access the deployed application:
 
-- **Dashboard:** YOUR_VERCEL_URL
-- **API Documentation:** YOUR_VERCEL_URL/docs
-
+- **Dashboard:** (https://vercel.com/saph1/student-dropout-risk-classifier-955v/HyVAGfnYg7FvcjThfzubPrP7gE8U)
+- 
 ## Future Improvements
 
 - Add model monitoring and prediction logging.
