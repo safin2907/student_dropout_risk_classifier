@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Dropout Analytics</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Dropout Analytics</h1>
+        <p>Machine Learning Powered Early Warning System</p>
+    </header>
+
+    <main>
+
+        <section class="stats">
+
+            <div class="card">
+                <h3>Total Students</h3>
+                <h2 id="total">--</h2>
+            </div>
+
+            <div class="card">
+                <h3>Dropout Students</h3>
+                <h2 id="dropouts">--</h2>
+            </div>
+
+            <div class="card">
+                <h3>Retention Rate</h3>
+                <h2 id="retention">--</h2>
+            </div>
+
+            <div class="card">
+                <h3>Dropout Rate</h3>
+                <h2 id="dropout-rate">--</h2>
+            </div>
+
+        </section>
+
+
+        <section class="charts">
+
+            <div class="card">
+                <h2>Student Distribution</h2>
+                <canvas id="distributionChart"></canvas>
+            </div>
+
+            <div class="card">
+                <h2>Model Comparison</h2>
+                <canvas id="modelChart"></canvas>
+            </div>
+
+        </section>
+
+
+        <section class="card">
+
+            <h2>Top Predictive Features</h2>
+
+            <canvas id="importanceChart"></canvas>
+
+        </section>
+
+
+        <section class="card prediction">
+
+            <h2>Student Dropout Prediction</h2>
+
+            <p>
+                Enter the student's encoded feature values
+                to generate a prediction.
+            </p>
+
+            <form id="predictionForm">
+
+                <div id="featureInputs"></div>
+
+                <button type="submit">
+                    Predict Dropout Risk
+                </button>
+
+            </form>
+
+            <div id="predictionResult"></div>
+
+        </section>
+
+    </main>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
