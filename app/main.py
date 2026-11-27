@@ -29,23 +29,23 @@ STATIC_DIR = BASE_DIR / "app" / "static"
 # -----------------------------
 
 model = joblib.load(
-    MODEL_DIR / "best_dropout_model.joblib"
+    MODEL_DIR / "../saved_models/best_dropout_model.joblib"
 )
 
 feature_names = joblib.load(
-    MODEL_DIR / "feature_names.joblib"
+    MODEL_DIR / "../saved_models/feature_names.joblib"
 )
 
 results = pd.read_csv(
-    RESULT_DIR / "model_comparison_results.csv"
+    RESULT_DIR / "../results/model_comparison_results.csv"
 )
 
 importance = pd.read_csv(
-    RESULT_DIR / "feature_importance.csv"
+    RESULT_DIR / "../results/feature_importance.csv"
 )
 
 target_data = pd.read_csv(
-    DATA_DIR / "cleaned_dataset.csv",
+    DATA_DIR / "../data/cleaned_dataset.csv",
     usecols=["dropout"]
 )
 
